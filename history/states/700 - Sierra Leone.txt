@@ -9,7 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = NFA
+		owner = WAF
+		add_core_of = WAF
 		add_core_of = SIE
 		add_claim_by = NFA
 

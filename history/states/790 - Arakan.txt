@@ -9,8 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = BRM
-		add_core_of = BRM
+		owner = EMA
+		add_core_of = EMA
 		add_to_array = { state_victory_points = 12090 }
 
 		victory_points = { 12090 5 } #Sitwe

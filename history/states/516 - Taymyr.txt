@@ -6,7 +6,8 @@ state = {
 	impassable = yes
 
 	history = {
-		owner = RUS
+		owner = SIB
+		add_core_of = SIB
 		add_core_of = RUS
 
 		buildings = {

@@ -6,8 +6,8 @@ state = {
 	impassable = yes
 
 	history = {
-		owner = WIF
-		add_core_of = WIF
+		owner = GUY
+		add_core_of = GUY
 		add_core_of = GYA
 		add_claim_by = VEN
 

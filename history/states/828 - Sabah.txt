@@ -10,7 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = GEA
+		owner = MAL
+		add_core_of = MAL
 		add_claim_by = GEA
 		add_core_of = SAR
 		add_to_array = { state_victory_points = 10199 }

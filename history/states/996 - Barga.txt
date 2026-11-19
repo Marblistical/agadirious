@@ -5,8 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = FNG
-		add_core_of = FNG
+		owner = MAN
+		add_core_of = MAN
 		add_claim_by = MON
 		add_to_array = { state_victory_points = 4745 } #Hailar
 		add_to_array = { state_victory_points = 10612 } #Manzhouli

@@ -5,7 +5,8 @@ state = {
 	state_category = four
 
 	history = {
-		owner = TUR
+		owner = HEJ
+		add_core_of = HEJ
 		add_core_of = TUR
 		add_core_of = LEB
 		add_claim_by = SYR

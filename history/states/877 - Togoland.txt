@@ -5,7 +5,8 @@ state = {
 	state_category = two
 
 	history = {
-		owner = MAF
+		owner = WAF
+		add_core_of = WAF
 		add_core_of = MAF
 		add_core_of = TOG
 

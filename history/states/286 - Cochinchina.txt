@@ -9,8 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = GEA
-		add_core_of = GEA
+		owner = VIE
+		add_core_of = VIE
 		add_core_of = VIN
 		add_to_array = { state_victory_points = 4401 }
 

@@ -5,7 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = SIA
+		owner = LPB
+		add_core_of = LPB
 		add_claim_by = SIA
 		add_core_of = LAO
 

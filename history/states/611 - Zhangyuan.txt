@@ -5,8 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = QIE
-		add_core_of = QIE
+		owner = BPC
+		add_core_of = BPC
 		add_to_array = { state_victory_points = 6904 } #Zhangyuan
 
 		buildings = {

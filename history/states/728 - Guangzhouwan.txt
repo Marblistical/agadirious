@@ -5,7 +5,8 @@ state = {
 	state_category = minor_port
 
 	history = {
-		owner = GEA
+		owner = GDC
+		add_core_of = GDC
 		add_core_of = GXC
 		add_claim_by = GEA
 		add_to_array = { state_victory_points = 11981 } #Zhanjiang

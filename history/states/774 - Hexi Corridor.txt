@@ -10,7 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = XSM
+		owner = GSM
+		add_core_of = GSM
 		add_core_of = XSM
 		add_to_array = { state_victory_points = 2028 } #Jiuquan
 		add_to_array = { state_victory_points = 5100 } #Zhangye

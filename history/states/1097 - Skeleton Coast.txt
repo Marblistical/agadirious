@@ -6,7 +6,8 @@ state = {
 	impassable = yes
 
 	history = {
-		owner = MAF
+		owner = SAF
+		add_core_of = SAF
 		add_core_of = MAF
 		add_core_of = NMB
 

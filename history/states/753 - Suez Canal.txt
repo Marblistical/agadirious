@@ -5,7 +5,7 @@ state = {
 	state_category = major_port
 
 	history = {
-		owner = ENG
+		owner = EGY
 		add_core_of = EGY
 		add_to_array = { state_victory_points = 4073 }
 		add_to_array = { state_victory_points = 12049 }

@@ -6,7 +6,8 @@ state = {
 	local_supplies = 6.0
 
 	history = {
-		owner = RUS
+		owner = AMC
+		add_core_of = AMC
 		add_core_of = RUS
 
 		add_to_array = { state_victory_points = 7851 }

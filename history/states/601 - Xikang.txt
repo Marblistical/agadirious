@@ -12,7 +12,8 @@ state = {
 	}
 
 	history = {
-		owner = SZC
+		owner = XIK
+		add_core_of = XIK
 		add_core_of = SZC
 		add_claim_by = TIB
 

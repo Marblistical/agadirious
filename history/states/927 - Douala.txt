@@ -9,7 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = MAF
+		owner = EQA
+		add_core_of = EQA
 		add_core_of = MAF
 		add_core_of = CMR
 

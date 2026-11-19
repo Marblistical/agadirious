@@ -5,7 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = SOM
+		owner = ETH
+		add_core_of = ETH
 		add_core_of = SOM
 		add_claim_by = ETH
 

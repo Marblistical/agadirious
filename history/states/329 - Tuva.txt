@@ -9,7 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = RUS
+		owner = URY
+		add_core_of = URY
 		add_core_of = RUS
 		add_to_array = { state_victory_points = 10627 } #Khem-Beldyr
 		victory_points = { 10627 3 } #POP 1 + STRAT 1 + POL 0 = SIG 2

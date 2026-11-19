@@ -9,7 +9,8 @@ state = {
 	}
 
 	history = {
-		owner = RUS
+		owner = FER
+		add_core_of = FER
 		add_core_of = RUS
 
 		add_to_array = { state_victory_points = 4290 } #VP added via Russian content later

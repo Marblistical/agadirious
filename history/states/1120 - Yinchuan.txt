@@ -5,7 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = XSM
+		owner = NXM
+		add_core_of = NXM
 		add_core_of = XSM
 		add_to_array = { state_victory_points = 10724 } #Yinchuan
 

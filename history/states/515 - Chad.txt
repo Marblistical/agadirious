@@ -6,7 +6,8 @@ state = {
 	local_supplies = 3.0
 
 	history = {
-		owner = NFA
+		owner = OUA
+		add_core_of = OUA
 		add_core_of = CHA
 		add_claim_by = NFA
 		add_to_array = { state_victory_points = 13213 }

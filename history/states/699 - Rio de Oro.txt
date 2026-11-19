@@ -5,7 +5,7 @@ state = {
 	state_category = wasteland
 
 	history = {
-		owner = SPA
+		owner = MOR
 		add_core_of = MOR
 		add_core_of = MRT
 		add_claim_by = SPA

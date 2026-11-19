@@ -6,7 +6,8 @@ state = {
 	local_supplies = 2.0
 
 	history = {
-		owner = MAF
+		owner = OUA
+		add_core_of = OUA
 		add_core_of = MAF
 		add_core_of = CAR
 

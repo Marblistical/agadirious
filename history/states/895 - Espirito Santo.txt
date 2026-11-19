@@ -5,8 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = BRA
-		add_core_of = BRA
+		owner = ESP
+		add_core_of = ESP
 		add_to_array = { state_victory_points = 10999 }
 
 		buildings = {

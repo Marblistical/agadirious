@@ -10,7 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = RUS
+		owner = ALS
+		add_core_of = ALS
 		add_core_of = RUS
 		add_core_of = KAZ
 		add_to_array = { state_victory_points = 4250 }

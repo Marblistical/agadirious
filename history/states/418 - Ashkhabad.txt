@@ -5,7 +5,8 @@ state = {
 	state_category = one
 
 	history = {
-		owner = PER
+		owner = TRK
+		add_core_of = TRK
 		add_core_of = PER
 		add_core_of = KHI
 		add_to_array = { state_victory_points = 12333 }

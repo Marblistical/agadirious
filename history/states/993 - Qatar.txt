@@ -5,7 +5,7 @@ state = {
 	state_category = wasteland
 
 	history = {
-		owner = TUR
+		owner = TRU
 		add_core_of = TUR
 		add_core_of = TRU
 		add_claim_by = SAU

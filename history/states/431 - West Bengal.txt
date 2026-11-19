@@ -10,8 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = HND
-		add_core_of = HND
+		owner = EMA
+		add_core_of = EMA
 		add_claim_by = PRF
 		add_claim_by = RAJ
 		add_to_array = { state_victory_points = 7220 }

@@ -10,7 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = XSM
+		owner = SHX
+		add_core_of = SHX
 		add_core_of = XSM
 		add_core_of = MON
 		add_to_array = { state_victory_points = 10424 } #Guisui

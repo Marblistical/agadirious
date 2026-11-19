@@ -10,9 +10,8 @@ state = { #Jindong/Eastern Shanxi
 	}
 
 	history = {
-		owner = QIE
+		owner = SHX
 		add_core_of = SHX
-		add_core_of = QIE
 		add_to_array = { state_victory_points = 1180 } #Jincheng
 		add_to_array = { state_victory_points = 12078 } #Yangquan
 		add_to_array = { state_victory_points = 12432 } #Datong

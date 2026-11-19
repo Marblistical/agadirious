@@ -6,7 +6,8 @@ state = {
 	impassable = yes
 
 	history = {
-		owner = RUS
+		owner = YAK
+		add_core_of = YAK
 		add_core_of = RUS
 
 		buildings = {

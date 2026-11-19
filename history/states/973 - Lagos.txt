@@ -5,7 +5,8 @@ state = {
 	state_category = three
 
 	history = {
-		owner = MAF
+		owner = WAF
+		add_core_of = WAF
 		add_core_of = NGA
 		add_claim_by = MAF
 

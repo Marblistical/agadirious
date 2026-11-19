@@ -10,8 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = NFA
-		add_core_of = NFA
+		owner = WAF
+		add_core_of = WAF
 		add_core_of = SEN
 		add_to_array = { state_victory_points = 4948 }
 		add_to_array = { state_victory_points = 12710 }

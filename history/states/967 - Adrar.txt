@@ -6,7 +6,8 @@ state = {
 	impassable = yes
 
 	history = {
-		owner = NFA
+		owner = MOR
+		add_core_of = MOR
 		add_core_of = MRT
 		add_claim_by = NFA
 

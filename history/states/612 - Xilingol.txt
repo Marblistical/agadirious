@@ -6,7 +6,8 @@ state = {
 	local_supplies = 6.0
 
 	history = {
-		owner = MON
+		owner = PLM
+		add_core_of = PLM
 		add_core_of = MON
 		add_core_of = XSM
 		add_to_array = { state_victory_points = 7648 } #Xilinhot

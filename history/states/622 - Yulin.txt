@@ -10,7 +10,8 @@ state = { #Shaanxi
 	}
 
 	history = {
-		owner = SHX
+		owner = SHA
+		add_core_of = SHA
 		add_core_of = SHX
 		add_to_array = { state_victory_points = 12356 } #Yan'an
 		victory_points = { 12356 20 } #POP 3 + STRAT 1 + POL 1 + BAL 1 = SIG 6

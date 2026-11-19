@@ -5,7 +5,8 @@ state = {
 	state_category = zero_island
 
 	history = {
-		owner = GEA
+		owner = AST
+		add_core_of = AST
 		add_core_of = SSI
 		add_claim_by = GEA
 

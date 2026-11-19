@@ -5,7 +5,8 @@ state = {
 	state_category = minor_port
 
 	history = {
-		owner = POR
+		owner = EQA
+		add_core_of = EQA
 		add_core_of = ANG
 		add_core_of = COG
 		add_claim_by = POR

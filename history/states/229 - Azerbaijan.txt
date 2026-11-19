@@ -10,8 +10,8 @@ state = {
 	}
 
 	history = {
-		owner = AZR
-		add_core_of = AZR
+		owner = PER
+		add_core_of = PER
 		add_to_array = { state_victory_points = 7661 }
 		add_to_array = { state_victory_points = 11674 }
 		add_to_array = { state_victory_points = 4473 }

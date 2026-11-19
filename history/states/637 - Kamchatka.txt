@@ -5,7 +5,8 @@ state = {
 	state_category = wasteland
 
 	history = {
-		owner = RUS
+		owner = FER
+		add_core_of = FER
 		add_core_of = RUS
 
 		add_to_array = { state_victory_points = 4728 }
