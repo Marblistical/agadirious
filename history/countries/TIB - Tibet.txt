@@ -24,8 +24,11 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 15
-	communism = 15
-	fascism = 5
-	neutrality = 65
+	syndicalist = 1
+	communism = 1
+	progressive = 3
+	democratic = 6
+	conservative = 14
+	neutrality = 61
+	fascism = 14
 }

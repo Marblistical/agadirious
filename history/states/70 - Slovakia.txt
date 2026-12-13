@@ -12,8 +12,7 @@ state = {
 	}
 
 	history = {
-		owner = ZAP
-		add_core_of = ZAP
+		owner = SLO
 		add_core_of = HUN
 		add_core_of = SLO
 		add_to_array = { state_victory_points = 541 }
@@ -34,6 +33,9 @@ state = {
 			infrastructure = 3
 			industrial_complex = 3
 			arms_factory = 1
+			3484 = {
+				landmark_bojnice_castle = 1
+			}
 		}
 	}
 

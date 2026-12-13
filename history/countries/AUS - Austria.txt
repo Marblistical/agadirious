@@ -129,23 +129,20 @@ country_event = { id = austria_events.3 days = 4108 } #Death of Karl I
 country_event = { id = austria_events.4 days = 3432 } #Death of Emil Skoda
 
 set_politics = {
-	ruling_party = communism
+	ruling_party = conservative
 	last_election = "1930.3.9"
 	election_frequency = 72
 	elections_allowed = yes
 }
 
 set_popularities = {
-	totalist = 0
 	syndicalist = 0
-	radical_socialist = 4
-	social_democrat = 37
-	social_liberal = 3
-	market_liberal = 4
-	social_conservative = 47
-	authoritarian_democrat = 3
-	paternal_autocrat = 2
-	national_populist = 0
+	communism = 4
+	progressive = 37
+	democratic = 7
+	conservative = 47
+	neutrality = 5
+	fascism = 0
 }
 
 ### Relations ###

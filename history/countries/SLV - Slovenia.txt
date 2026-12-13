@@ -4,21 +4,18 @@ set_stability = 0.50
 set_cosmetic_tag = SLV_habsburg
 
 set_politics = {
-	ruling_party = social_democrat
+	ruling_party = progressive
 	elections_allowed = no
 }
 
 set_popularities = {
-	totalist = 0
 	syndicalist = 2
-	radical_socialist = 5
-	social_democrat = 45
-	social_liberal = 0
-	market_liberal = 8
-	social_conservative = 30
-	authoritarian_democrat = 0
-	paternal_autocrat = 5
-	national_populist = 5
+	communism = 5
+	progressive = 45
+	democratic = 8
+	conservative = 30
+	neutrality = 5
+	fascism = 5
 }
 
 ### Integration ###

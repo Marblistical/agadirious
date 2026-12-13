@@ -17,15 +17,18 @@ set_technology = {
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = progressive
 	last_election = "1932.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	democratic = 65
-	communism = 15
-	fascism = 5
-	neutrality = 15
+	syndicalist = 6
+	communism = 13
+	progressive = 58
+	democratic = 13
+	conservative = 6
+	neutrality = 3
+	fascism = 1
 }

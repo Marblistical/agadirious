@@ -7,7 +7,6 @@ state = {
 	history = {
 		owner = SPO
 		add_core_of = SPO
-		add_core_of = BRA
 		add_to_array = { state_victory_points = 10360 }
 		add_to_array = { state_victory_points = 10513 }
 		add_to_array = { state_victory_points = 5112 }

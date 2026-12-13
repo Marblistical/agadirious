@@ -93,26 +93,21 @@ add_breakthrough_progress = {
 }
 
 set_politics = {
-	ruling_party = social_liberal
+	ruling_party = democratic
 	last_election = "1930.11.9"
 	election_frequency = 48
 	elections_allowed = no
 }
 
-set_popularities = {
-	totalist = 0
+set_set_popularities = {
 	syndicalist = 2
-	radical_socialist = 4
-	social_democrat = 12
-	social_liberal = 32
-	market_liberal = 22
-	social_conservative = 9
-	authoritarian_democrat = 6
-	paternal_autocrat = 11
-	national_populist = 2
-}
-
-### Country Leaders ###
+	communism = 4
+	progressive = 12
+	democratic = 54
+	conservative = 9
+	neutrality = 17
+	fascism = 2
+}### Country Leaders ###
 recruit_character = CZE_stanislav_kostka_neumann
 recruit_character = CZE_zdenek_nejedly
 recruit_character = CZE_frantisek_soukup

@@ -86,23 +86,20 @@ GER = {
 }
 
 set_politics = {
-	ruling_party = market_liberal
+	ruling_party = democratic
 	last_election = "1934.5.18"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	totalist = 0
 	syndicalist = 8
-	radical_socialist = 6
-	social_democrat = 18
-	social_liberal = 17
-	market_liberal = 24
-	social_conservative = 14
-	authoritarian_democrat = 6
-	paternal_autocrat = 0
-	national_populist = 7
+	communism = 6
+	progressive = 18
+	democratic = 41
+	conservative = 14
+	neutrality = 6
+	fascism = 7
 }
 
 ### Ideas ###

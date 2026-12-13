@@ -11,8 +11,8 @@ state = {
 	}
 
 	history = {
-		owner = ZAP
-		add_core_of = ZAP
+		owner = SLO
+		add_core_of = SLO
 		add_to_array = { state_victory_points = 6499 }
 		add_to_array = { state_victory_points = 6522 }
 		add_to_array = { state_victory_points = 9427 }
